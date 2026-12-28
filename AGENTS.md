@@ -45,6 +45,8 @@ biztalk_antigravity/
 ├── .env                        # UPSTAGE_API_KEY 등 환경 변수 (Git 제외)
 ├── .gitignore
 ├── AGENTS.md
+├── requirements.txt            # Vercel 배포용 (-r backend/requirements.txt)
+├── vercel.json                 # Vercel 배포 설정
 ├── 개요서_업무말투변환기.md
 └── PRD_업무말투변환기.md
 ```

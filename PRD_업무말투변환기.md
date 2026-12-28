@@ -224,6 +224,8 @@ biztalk_antigravity/
 │       └── app.js
 ├── .env                    # API 키 (git 제외)
 ├── .gitignore
+├── requirements.txt        # Vercel 배포용 (-r backend/requirements.txt)
+├── vercel.json             # Vercel 배포 설정
 └── PRD_업무말투변환기.md
 ```
 
